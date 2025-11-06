@@ -1,0 +1,929 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Andhra Pradesh"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79,
+              13.5
+            ],
+            [
+              80,
+              13.5
+            ],
+            [
+              80,
+              15
+            ],
+            [
+              79,
+              15
+            ],
+            [
+              79,
+              13.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Arunachal Pradesh"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91,
+              27
+            ],
+            [
+              95,
+              27
+            ],
+            [
+              95,
+              29
+            ],
+            [
+              91,
+              29
+            ],
+            [
+              91,
+              27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Assam"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90,
+              26
+            ],
+            [
+              96,
+              26
+            ],
+            [
+              96,
+              28
+            ],
+            [
+              90,
+              28
+            ],
+            [
+              90,
+              26
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Bihar"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83,
+              24
+            ],
+            [
+              88,
+              24
+            ],
+            [
+              88,
+              27
+            ],
+            [
+              83,
+              27
+            ],
+            [
+              83,
+              24
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Chhattisgarh"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80,
+              19
+            ],
+            [
+              84,
+              19
+            ],
+            [
+              84,
+              23
+            ],
+            [
+              80,
+              23
+            ],
+            [
+              80,
+              19
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Goa"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73,
+              15
+            ],
+            [
+              75,
+              15
+            ],
+            [
+              75,
+              16
+            ],
+            [
+              73,
+              16
+            ],
+            [
+              73,
+              15
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Gujarat"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              68,
+              20
+            ],
+            [
+              74,
+              20
+            ],
+            [
+              74,
+              24
+            ],
+            [
+              68,
+              24
+            ],
+            [
+              68,
+              20
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Haryana"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75,
+              27
+            ],
+            [
+              77,
+              27
+            ],
+            [
+              77,
+              30
+            ],
+            [
+              75,
+              30
+            ],
+            [
+              75,
+              27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Himachal Pradesh"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76,
+              30
+            ],
+            [
+              79,
+              30
+            ],
+            [
+              79,
+              33
+            ],
+            [
+              76,
+              33
+            ],
+            [
+              76,
+              30
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Jharkhand"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83,
+              22
+            ],
+            [
+              87,
+              22
+            ],
+            [
+              87,
+              25
+            ],
+            [
+              83,
+              25
+            ],
+            [
+              83,
+              22
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Karnataka"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74,
+              12
+            ],
+            [
+              76,
+              12
+            ],
+            [
+              76,
+              15
+            ],
+            [
+              74,
+              15
+            ],
+            [
+              74,
+              12
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Kerala"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75,
+              8
+            ],
+            [
+              77,
+              8
+            ],
+            [
+              77,
+              12
+            ],
+            [
+              75,
+              12
+            ],
+            [
+              75,
+              8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Madhya Pradesh"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77,
+              21
+            ],
+            [
+              82,
+              21
+            ],
+            [
+              82,
+              26
+            ],
+            [
+              77,
+              26
+            ],
+            [
+              77,
+              21
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Maharashtra"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72,
+              18
+            ],
+            [
+              76,
+              18
+            ],
+            [
+              76,
+              22
+            ],
+            [
+              72,
+              22
+            ],
+            [
+              72,
+              18
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Manipur"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              93,
+              23
+            ],
+            [
+              95,
+              23
+            ],
+            [
+              95,
+              25
+            ],
+            [
+              93,
+              25
+            ],
+            [
+              93,
+              23
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Meghalaya"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90,
+              25
+            ],
+            [
+              92,
+              25
+            ],
+            [
+              92,
+              27
+            ],
+            [
+              90,
+              27
+            ],
+            [
+              90,
+              25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Mizoram"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              92,
+              21
+            ],
+            [
+              93,
+              21
+            ],
+            [
+              93,
+              24
+            ],
+            [
+              92,
+              24
+            ],
+            [
+              92,
+              21
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Nagaland"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              94,
+              25
+            ],
+            [
+              95,
+              25
+            ],
+            [
+              95,
+              27
+            ],
+            [
+              94,
+              27
+            ],
+            [
+              94,
+              25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Odisha"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              83,
+              18
+            ],
+            [
+              87,
+              18
+            ],
+            [
+              87,
+              22
+            ],
+            [
+              83,
+              22
+            ],
+            [
+              83,
+              18
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Punjab"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73,
+              29
+            ],
+            [
+              77,
+              29
+            ],
+            [
+              77,
+              32
+            ],
+            [
+              73,
+              32
+            ],
+            [
+              73,
+              29
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Rajasthan"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              69,
+              23
+            ],
+            [
+              77,
+              23
+            ],
+            [
+              77,
+              30
+            ],
+            [
+              69,
+              30
+            ],
+            [
+              69,
+              23
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Sikkim"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              88,
+              27
+            ],
+            [
+              89,
+              27
+            ],
+            [
+              89,
+              28
+            ],
+            [
+              88,
+              28
+            ],
+            [
+              88,
+              27
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Tamil Nadu"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78,
+              10
+            ],
+            [
+              80,
+              10
+            ],
+            [
+              80,
+              13
+            ],
+            [
+              78,
+              13
+            ],
+            [
+              78,
+              10
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Telangana"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78,
+              16
+            ],
+            [
+              81,
+              16
+            ],
+            [
+              81,
+              19
+            ],
+            [
+              78,
+              19
+            ],
+            [
+              78,
+              16
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Tripura"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91,
+              23
+            ],
+            [
+              92,
+              23
+            ],
+            [
+              92,
+              25
+            ],
+            [
+              91,
+              25
+            ],
+            [
+              91,
+              23
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Uttar Pradesh"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79,
+              25
+            ],
+            [
+              83,
+              25
+            ],
+            [
+              83,
+              28
+            ],
+            [
+              79,
+              28
+            ],
+            [
+              79,
+              25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "Uttarakhand"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78,
+              29
+            ],
+            [
+              81,
+              29
+            ],
+            [
+              81,
+              31
+            ],
+            [
+              78,
+              31
+            ],
+            [
+              78,
+              29
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "st_nm": "West Bengal"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              87,
+              22
+            ],
+            [
+              89,
+              22
+            ],
+            [
+              89,
+              26
+            ],
+            [
+              87,
+              26
+            ],
+            [
+              87,
+              22
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

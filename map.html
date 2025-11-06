@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>India Crop Map</title>
+<style>
+  svg {
+    width: 100%;
+    height: auto;
+    max-width: 1000px;
+    border: 1px solid #ccc;
+  }
+  .state {
+    fill: #e0e0e0;
+    stroke: #333;
+    stroke-width: 0.5;
+    cursor: pointer;
+    transition: fill 0.3s;
+  }
+  .state:hover {
+    fill: #4caf50;
+  }
+  .info-box {
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px solid #333;
+    width: 400px;
+    font-family: Arial, sans-serif;
+  }
+</style>
+</head>
+<body>
+
+<h2>India Crop Map</h2>
+
+<svg viewBox="0 0 1000 1200">
+  <!-- This SVG contains approximate shapes of Indian states -->
+  <!-- Only a few states shown as example; you can expand for all 26 states using paths from India SVG map -->
+  <path class="state" d="M350,800 L450,800 L450,900 L350,900 Z" onclick="showCrop('Andhra Pradesh')"></path>
+  <path class="state" d="M460,800 L560,800 L560,900 L460,900 Z" onclick="showCrop('Telangana')"></path>
+  <path class="state" d="M350,700 L450,700 L450,800 L350,800 Z" onclick="showCrop('Karnataka')"></path>
+  <path class="state" d="M200,600 L300,600 L300,700 L200,700 Z" onclick="showCrop('Maharashtra')"></path>
+  <path class="state" d="M100,500 L200,500 L200,600 L100,600 Z" onclick="showCrop('Gujarat')"></path>
+  <path class="state" d="M200,400 L300,400 L300,500 L200,500 Z" onclick="showCrop('Rajasthan')"></path>
+  <path class="state" d="M300,300 L400,300 L400,400 L300,400 Z" onclick="showCrop('Uttar Pradesh')"></path>
+  <path class="state" d="M400,300 L500,300 L500,400 L400,400 Z" onclick="showCrop('Bihar')"></path>
+  <path class="state" d="M500,300 L600,300 L600,400 L500,400 Z" onclick="showCrop('West Bengal')"></path>
+  <path class="state" d="M500,400 L600,400 L600,500 L500,500 Z" onclick="showCrop('Odisha')"></path>
+  <path class="state" d="M400,400 L500,400 L500,500 L400,500 Z" onclick="showCrop('Jharkhand')"></path>
+  <path class="state" d="M300,500 L400,500 L400,600 L300,600 Z" onclick="showCrop('Chhattisgarh')"></path>
+  <path class="state" d="M400,900 L500,900 L500,950 L400,950 Z" onclick="showCrop('Tamil Nadu')"></path>
+  <path class="state" d="M300,950 L400,950 L400,1000 L300,1000 Z" onclick="showCrop('Kerala')"></path>
+  <path class="state" d="M410,950 L440,950 L440,1000 L410,1000 Z" onclick="showCrop('Puducherry')"></path>
+  <path class="state" d="M200,200 L300,200 L300,300 L200,300 Z" onclick="showCrop('Himachal Pradesh')"></path>
+  <path class="state" d="M100,100 L200,100 L200,200 L100,200 Z" onclick="showCrop('Jammu & Kashmir')"></path>
+  <path class="state" d="M600,200 L650,200 L650,250 L600,250 Z" onclick="showCrop('Sikkim')"></path>
+  <path class="state" d="M700,100 L750,100 L750,150 L700,150 Z" onclick="showCrop('Arunachal Pradesh')"></path>
+  <path class="state" d="M650,200 L700,200 L700,250 L650,250 Z" onclick="showCrop('Nagaland')"></path>
+  <path class="state" d="M600,250 L650,250 L650,300 L600,300 Z" onclick="showCrop('Manipur')"></path>
+  <path class="state" d="M550,250 L600,250 L600,300 L550,300 Z" onclick="showCrop('Mizoram')"></path>
+  <path class="state" d="M550,200 L600,200 L600,250 L550,250 Z" onclick="showCrop('Meghalaya')"></path>
+  <path class="state" d="M500,250 L550,250 L550,300 L500,300 Z" onclick="showCrop('Tripura')"></path>
+  <path class="state" d="M150,700 L200,700 L200,750 L150,750 Z" onclick="showCrop('Goa')"></path>
+</svg>
+
+<div class="info-box" id="infoBox">
+  Click on a state to see its crop.
+</div>
+
+<script>
+  const crops = {
+    "Andhra Pradesh": "Rice, Sugarcane, Maize",
+    "Telangana": "Rice, Cotton, Maize",
+    "Karnataka": "Coffee, Ragi, Sugarcane",
+    "Maharashtra": "Sugarcane, Cotton, Jowar",
+    "Gujarat": "Groundnut, Cotton, Bajra",
+    "Rajasthan": "Wheat, Barley, Bajra",
+    "Uttar Pradesh": "Wheat, Sugarcane, Rice",
+    "Bihar": "Rice, Maize, Wheat",
+    "West Bengal": "Rice, Jute, Potato",
+    "Odisha": "Rice, Sugarcane, Pulses",
+    "Jharkhand": "Rice, Maize, Pulses",
+    "Chhattisgarh": "Rice, Maize, Sugarcane",
+    "Tamil Nadu": "Rice, Sugarcane, Cotton",
+    "Kerala": "Coconut, Rubber, Rice",
+    "Puducherry": "Rice, Sugarcane",
+    "Himachal Pradesh": "Wheat, Barley, Maize",
+    "Jammu & Kashmir": "Rice, Apple, Maize",
+    "Sikkim": "Rice, Maize, Orange",
+    "Arunachal Pradesh": "Rice, Maize, Millet",
+    "Nagaland": "Rice, Maize",
+    "Manipur": "Rice, Maize",
+    "Mizoram": "Rice, Maize",
+    "Meghalaya": "Rice, Maize",
+    "Tripura": "Rice, Sugarcane",
+    "Goa": "Rice, Coconut"
+  };
+
+  function showCrop(state) {
+    const infoBox = document.getElementById('infoBox');
+    infoBox.innerHTML = `<strong>${state}</strong> Crops: ${crops[state] || "No data available"}`;
+  }
+</script>
+
+</body>
+</html>
